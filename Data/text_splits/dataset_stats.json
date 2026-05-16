@@ -1,0 +1,33 @@
+{
+  "source_csv": "C:\\Users\\salma\\OneDrive\\Desktop\\cyberbullying-blocker\\Data\\cyberbullying_tweets.csv\\cyberbullying_tweets.csv",
+  "deduplicated": true,
+  "seed": 42,
+  "total_examples": 46017,
+  "splits": {
+    "train": {
+      "n": 36813,
+      "labels": {
+        "not_bullying_0": 5142,
+        "bullying_1": 31671
+      }
+    },
+    "val": {
+      "n": 4602,
+      "labels": {
+        "not_bullying_0": 643,
+        "bullying_1": 3959
+      }
+    },
+    "test": {
+      "n": 4602,
+      "labels": {
+        "not_bullying_0": 643,
+        "bullying_1": 3959
+      }
+    }
+  },
+  "label_map": {
+    "0": "not_bullying",
+    "1": "bullying"
+  }
+}

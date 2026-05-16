@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cyberbullying Shield</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="popup">
+    <header class="header">
+      <span class="logo">🛡️</span>
+      <h1>Cyberbullying Shield</h1>
+      <p class="tagline">Real-time protection from harmful content</p>
+    </header>
+    
+    <section class="status">
+      <label class="toggle-row">
+        <span class="label">Extension enabled</span>
+        <input type="checkbox" id="enabled" checked>
+        <span class="slider"></span>
+      </label>
+    </section>
+    
+    <section class="backend">
+      <h2>BERT backend</h2>
+      <input type="url" id="backendUrl" placeholder="http://localhost:8000">
+      <p class="hint">Leave empty for keyword detection only</p>
+    </section>
+    
+    <section class="options">
+      <h2>Detection modes</h2>
+      <label class="toggle-row">
+        <span class="label">Text detection</span>
+        <input type="checkbox" id="textDetection" checked>
+        <span class="slider"></span>
+      </label>
+      <label class="toggle-row">
+        <span class="label">Image & alt text</span>
+        <input type="checkbox" id="imageDetection" checked>
+        <span class="slider"></span>
+      </label>
+      <label class="toggle-row">
+        <span class="label">Video (frame sampling)</span>
+        <input type="checkbox" id="videoDetection">
+        <span class="slider"></span>
+      </label>
+    </section>
+
+    <section class="sensitivity">
+      <h2>Detection sensitivity</h2>
+      <p class="hint">Adjusts how strict blocking is (rules + model fusion). Does not retrain the server model.</p>
+      <select id="detectionSensitivity" class="select-input" aria-label="Detection sensitivity">
+        <option value="high_recall">High recall — catch more harmful content</option>
+        <option value="balanced">Balanced</option>
+        <option value="high_precision">High precision — fewer false blocks</option>
+      </select>
+    </section>
+    
+    <section class="reveal">
+      <h2>Revealed content</h2>
+      <p class="hint">Content you chose to reveal stays visible. Clear to re-block on next visit.</p>
+      <button id="clearRevealed" class="btn secondary">Clear revealed list</button>
+    </section>
+    
+    <footer class="footer">
+      <p>Detects text, image alt text & embedded image text</p>
+    </footer>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>

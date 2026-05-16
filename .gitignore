@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+.venv/
+venv/
+env/
+*.egg-info/
+dist/
+build/
+
+# Secrets and local config
+.env
+.env.*
+*.pem
+
+# ML weights and exports (large; train locally)
+*.pt
+*.pth
+*.onnx
+backend/eval_reports/
+backend/exports/
+backend/error_lists/
+
+# Image / manual datasets (large or private)
+Data/manual_dataset/
+Data/manual_splits/
+Data/hateful_memes_splits/
+Data/cyberbullying_tweets.csv/
+
+# Keep text split CSVs optional — uncomment to exclude all data:
+# Data/
+
+# OS and editors
+.DS_Store
+Thumbs.db
+desktop.ini
+.cursor/
+.vscode/
+*.swp
+*~
+
+# Logs
+*.log

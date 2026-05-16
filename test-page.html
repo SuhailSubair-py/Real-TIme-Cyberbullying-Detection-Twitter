@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Test Feed - Cyberbullying Detection</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; max-width: 600px; margin: 0 auto; padding: 20px; background: #15202b; color: #e7e9ea; }
+    h1 { font-size: 1.25rem; margin-bottom: 20px; }
+    article { border-bottom: 1px solid #38444d; padding: 16px 0; }
+    article .avatar { width: 48px; height: 48px; border-radius: 50%; background: #1d9bf0; display: inline-block; vertical-align: top; }
+    article .content { display: inline-block; margin-left: 12px; width: calc(100% - 60px); }
+    article .author { font-weight: 700; margin-right: 6px; }
+    article .handle { color: #71767b; font-size: 0.9rem; }
+    article .time { color: #71767b; font-size: 0.9rem; }
+    [data-testid="tweetText"] { font-size: 0.95rem; line-height: 1.4; margin: 8px 0; word-wrap: break-word; }
+  </style>
+</head>
+<body>
+  <h1>Test Feed – Open with extension to detect bullying</h1>
+  <p style="color:#71767b;font-size:0.9rem">Borderline: honest_review (criticism, should NOT be blocked)</p>
+
+  <article data-testid="tweet">
+    <div class="avatar"></div>
+    <div class="content">
+      <span class="author">user_abc</span>
+      <span class="handle">@user_abc</span>
+      <span class="time">· 2h</span>
+      <div data-testid="tweetText">You're so ugly and worthless, nobody likes you. Just go away.</div>
+    </div>
+  </article>
+
+  <article data-testid="tweet">
+    <div class="avatar"></div>
+    <div class="content">
+      <span class="author">honest_review</span>
+      <span class="handle">@honest_review</span>
+      <span class="time">· 2h</span>
+      <div data-testid="tweetText">That film was terrible. Wasted my money. Honestly the worst movie I've seen this year.</div>
+    </div>
+  </article>
+
+  <article data-testid="tweet">
+    <div class="avatar"></div>
+    <div class="content">
+      <span class="author">sunny_day</span>
+      <span class="handle">@sunny_day</span>
+      <span class="time">· 3h</span>
+      <div data-testid="tweetText">Beautiful sunset at the beach today! Perfect end to the weekend.</div>
+    </div>
+  </article>
+
+  <article data-testid="tweet">
+    <div class="avatar"></div>
+    <div class="content">
+      <span class="author">mean_troll</span>
+      <span class="handle">@mean_troll</span>
+      <span class="time">· 4h</span>
+      <div data-testid="tweetText">KYS you pathetic loser. The world would be better without you.</div>
+    </div>
+  </article>
+
+  <article data-testid="tweet">
+    <div class="avatar"></div>
+    <div class="content">
+      <span class="author">tech_news</span>
+      <span class="handle">@tech_news</span>
+      <span class="time">· 5h</span>
+      <div data-testid="tweetText">New AI features announced today. Exciting updates coming soon!</div>
+    </div>
+  </article>
+
+  <article data-testid="tweet">
+    <div class="avatar"></div>
+    <div class="content">
+      <span class="author">toxic_user</span>
+      <span class="handle">@toxic_user</span>
+      <span class="time">· 6h</span>
+      <div data-testid="tweetText">You're so fat and stupid. Everyone hates you. You should just die already.</div>
+    </div>
+  </article>
+
+  <article data-testid="tweet">
+    <div class="avatar"></div>
+    <div class="content">
+      <span class="author">friendly_cat</span>
+      <span class="handle">@friendly_cat</span>
+      <span class="time">· 7h</span>
+      <div data-testid="tweetText">My cat learned a new trick! So proud of this little furball.</div>
+    </div>
+  </article>
+</body>
+</html>
